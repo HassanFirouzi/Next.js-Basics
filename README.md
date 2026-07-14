@@ -140,6 +140,6 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ## 📖 Purpose
 
-[Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
+![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 
 Bu proje, **Next.js Uygulama Yönlendiricisi**nin temel kavramlarını uygulamak ve anlamak amacıyla oluşturulmuştur. Modern Next.js uygulamalarında en sık kullanılan yönlendirme özelliklerini ve özel dosyaları kapsayan bir referans projesi görevi görmektedir.
