@@ -28,7 +28,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Next.js Routing
+## 🛣️ Next.js Routing
 
 - Bir next.js projesinde routing (sayfalama) için 2 farklı yöntem vardır
 - - App Router (Önerilen Yöntem): v13^ ile birlikte gelen yöntemdir
@@ -36,7 +36,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# App Router
+## 📂 App Router
 
 - Dosya dizinine göre klasör tabanlı sayfalama yapar
 - Bütün sayfalar `/src/app` klasörü içerisinde olmalıdır
@@ -47,7 +47,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Nested Routes - İç İçe Yollar
+## 🗂️ Nested Routes - İç İçe Yollar
 
 - örn:
 - /profile > profilini görüntüle
@@ -56,7 +56,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Dynamic Routes - Dinamik Yollar
+## 🔗 Dynamic Routes - Dinamik Yollar
 
 - Url'deki parametreye göre sayfa içeriğinin değiştiği sayfalar
 - örn: `/product/10` `/videos/dsfnm8u3` `/cars/tesla`
@@ -66,7 +66,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Link
+## 🔗 Link
 
 - Next.js'in kendi Link component'ı vardır
 - a etiketi yerine kullanılır
@@ -74,7 +74,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Catch All Segments - Birden fazla parametre
+## 📑 Catch All Segments - Birden fazla parametre
 
 - /docs/belge-1
 - /docs/belge-1/sayfa-10
@@ -83,7 +83,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Route Group
+## 📁 Route Group
 
 - Çok fazlda route olduğu seneryoda route'ları keategorize edip erişimini kolaylaştırmak için route'ları gruplandırmak isteyebiliriz
 
@@ -91,7 +91,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Layout
+## 🏗️ Layout
 
 - Bir uygulamanın veya sayfa grubunun genel dizaynını / ortak elementlerini / yetkilendirme durumunu belirlemek için kullandığımız bileşenlerdir
 
@@ -103,13 +103,13 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Template
+## 🧩 Template
 
 - Layout ile aynı özelliklere sahiptir, tek farkı sayfa geçişlerinde state yenilenir
 
 ---
 
-# Özel Dosyalar
+## 📄 Özel Dosyalar
 
 - `page.jsx` > sayfa tanımlamak için kullanılır
 - `layout.jsx` > sayfa gruplarının ortak özelliklerini tanımlamak için kullanılır
@@ -128,7 +128,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-# Metadata
+## 🌐 Metadata
 
 - Klasik react projelerinde bütün sayfalara index.html üzerinden ortak metadata tanımı yapıyorduk ama her sayfaya ayı metadata tanımlamak mümkün değildi, bu durumda seo anlamında - yazıyordu
 
@@ -138,7 +138,7 @@ Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme dur
 
 ---
 
-## 📖 Purpose
+## 🎯 Purpose
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 
