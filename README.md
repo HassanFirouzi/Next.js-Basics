@@ -1,36 +1,145 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 📚 Next.js Basics
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=node.js)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-4-06B6D4?logo=tailwindcss)
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Yönlendirme, düzenler, şablonlar, dinamik rotalar, meta veriler, yükleme durumları, hata işleme ve daha fazlası dahil olmak üzere **App Router** mimarisinin temel kavramlarını gösteren temel bir **Next.js** projesi.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🚀 Topics Covered
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js Routing
+- App Router
+- Nested Routes
+- Dynamic Routes
+- Link Component
+- Catch All Segments
+- Route Groups
+- Layout
+- Template
+- Special Files
+- Metadata
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+# Next.js Routing
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Bir next.js projesinde routing (sayfalama) için 2 farklı yöntem vardır
+- - App Router (Önerilen Yöntem): v13^ ile birlikte gelen yöntemdir
+- - Pages Router: v13 öncesi sürümünde kullanılan yöntemdir
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# App Router
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Dosya dizinine göre klasör tabanlı sayfalama yapar
+- Bütün sayfalar `/src/app` klasörü içerisinde olmalıdır
+- `/src/app` klasörü içerisinde tanımlanan ve içerisinde `page.jsx` dosyası olan bütün klasörler sayfa olarak algılanır
+- `page.jsx` içerisinde bileşen tanımlanıp export edilir
+- `page.jsx` dosyasını kapsayan klasörün adında yeni bir route oluşur
+- next.jsx `page.jsx` olarak tanımlanan sayfaları tespit edip otomatik olarak kendi route'ına ekler
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+# Nested Routes - İç İçe Yollar
+
+- örn:
+- /profile > profilini görüntüle
+- /profile/friend > arkadaşlarını görüntüle
+- /prodile/edit > profilini düzenle
+
+---
+
+# Dynamic Routes - Dinamik Yollar
+
+- Url'deki parametreye göre sayfa içeriğinin değiştiği sayfalar
+- örn: `/product/10` `/videos/dsfnm8u3` `/cars/tesla`
+- Bir route parametresi tanımlamak için react-router-dom'da, `/:parametre_ismi`
+- Next.js route parametresi tanımlamak için `[parametre_ismi]` isminde klasör tanımlarız
+- Component içerisinde url'deki paramtrelere erişmek için component'a otomatik olarak gelen params propunu kullanırız
+
+---
+
+# Link
+
+- Next.js'in kendi Link component'ı vardır
+- a etiketi yerine kullanılır
+- `href` propu ile yönlendireceğimiz adresi söyleriz
+
+---
+
+# Catch All Segments - Birden fazla parametre
+
+- /docs/belge-1
+- /docs/belge-1/sayfa-10
+- /docs/belge-1/sayfa-10/satir-20
+- `/docs/[...slug]`
+
+---
+
+# Route Group
+
+- Çok fazlda route olduğu seneryoda route'ları keategorize edip erişimini kolaylaştırmak için route'ları gruplandırmak isteyebiliriz
+
+- Route'ları normal bir klassör içerisinde koyarsak klasör ismi url'i etkiler ama klasör ismini `()` içerisine koyarsak url'e herhangi bir etkisi olmaz
+
+---
+
+# Layout
+
+- Bir uygulamanın veya sayfa grubunun genel dizaynını / ortak elementlerini / yetkilendirme durumunu belirlemek için kullandığımız bileşenlerdir
+
+- Bir sayfa grubunu veya projedeki bütün sayfaları kapsayabiliriz
+
+- Layout dosyasını oluşturduğumuz konuma bağlı olarak etkiledği sayfalar değişir
+- - Eğer app kalsörü içerisinde oluşturursak bütün sayfalara etki eder
+- - Eğer route grubu içerisinde oluşturursak ssadece o route grubundaki sayfalara etki eder
+
+---
+
+# Template
+
+- Layout ile aynı özelliklere sahiptir, tek farkı sayfa geçişlerinde state yenilenir
+
+---
+
+# Özel Dosyalar
+
+- `page.jsx` > sayfa tanımlamak için kullanılır
+- `layout.jsx` > sayfa gruplarının ortak özelliklerini tanımlamak için kullanılır
+- `template.jsx` > sayfa gruplarının ortak özelliklerini tanımlamak için kullanılır
+- `not-found.jsx` > 404 sayfasını tanımlamak için kullanılır
+
+- `loading.jsx`
+- - bir bileşen asenkron işlemi bekledği süre boyunca otomatik olarak ekran gelir
+- - loading dosyası oluşturduğumuz klasöre bağlı olarak sayfalara etki eder
+
+- `error.jsx`
+- - bir bileşen hata fırlattığı zaman otomatik olarak ekran gelir
+- - error dosyası oluşturduğumuz klasöre bağlı olarak sayfalara etki eder
+- - hata bilgilerini ve component'ı yeniden renderlamaya yarayan fonksiyonu prop olarak alır
+- - mutlaka sayfanın üst kısmında `use-client` ifadesi kullanılmalı
+
+---
+
+# Metadata
+
+- Klasik react projelerinde bütün sayfalara index.html üzerinden ortak metadata tanımı yapıyorduk ama her sayfaya ayı metadata tanımlamak mümkün değildi, bu durumda seo anlamında - yazıyordu
+
+- Next.js'de react'dan farklı olarak her sayfaya ayrı ayrı bir metadata tanımlama şansımız var bundan dolayı SEO anlamında klasör bir react projesine göre daha iyi seo puanı ederiz
+
+- Bir sayfanın metadatasını tanımlamak istiyorsak o sayfada bir `metadata` isminde bir nesne tanımlayıp export etmeliyiz
+
+---
+
+## 📖 Purpose
+
+[Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
+
+Bu proje, **Next.js Uygulama Yönlendiricisi**nin temel kavramlarını uygulamak ve anlamak amacıyla oluşturulmuştur. Modern Next.js uygulamalarında en sık kullanılan yönlendirme özelliklerini ve özel dosyaları kapsayan bir referans projesi görevi görmektedir.
